@@ -1,0 +1,4 @@
+CREATE DATABASE IF NOT EXISTS PeccyDB;
+CREATE USER 'xenokai'@'localhost' IDENTIFIED BY 'KaiXenoMode!';
+GRANT ALL PRIVILEGES ON PeccyDB.* TO 'xenokai'@'localhost';
+FLUSH PRIVILEGES;
